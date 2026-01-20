@@ -1,0 +1,103 @@
+/* GLOBAL SAFETY */
+* {
+  box-sizing: border-box;
+  
+}
+
+/* Full screen center */
+.auth-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e8ffe8;
+ 
+
+}
+
+/* Card */
+.center-box {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.center-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: green;
+}
+
+
+.center-box form {
+  display: flex ;
+  flex-direction: column ;
+  gap: 18px;
+}
+
+
+.center-box form input {
+  display: block ;
+  width: 100% ;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Button */
+.center-box form button {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.center-box form button:hover {
+  background: darkgreen;
+}
+
+/* Error message */
+.error-message {
+  background: #ffe5e5;
+  color: #b00020;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .center-box {
+    margin: 15px;
+  }
+}
+.error-message {
+  color: #b00020;
+  background: #ffe5e5;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.auth-image-box {
+  flex: 1;
+
+  /* 🔴 IMAGE FROM CSS */
+  background-image: url("/main.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Optional styling */
+  min-height: 100%;
+}

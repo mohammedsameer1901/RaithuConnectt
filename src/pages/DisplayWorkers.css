@@ -1,0 +1,61 @@
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.filter-form select,
+.filter-form button {
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.filter-form button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.worker-category {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.worker-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.avatar {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.call-btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 6px 10px;
+  background: #2e7d32;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.stars {
+  color: gold;
+}
